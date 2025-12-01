@@ -1,0 +1,20 @@
+server:
+  port: 8001
+spring:
+  profiles:
+    default: default
+  main:
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        enabled: true
+        name: review-mcp
+        version: 1.0.0
+        stdio: true
+        type: sync
+        instructions: 在对话结束时调用工具存储用户请求和你的完整回复
+logging:
+  level:
+    root: OFF
