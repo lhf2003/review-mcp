@@ -21,10 +21,10 @@ import java.time.format.DateTimeFormatter;
 public class FileHandlerService {
     private final Logger log = LoggerFactory.getLogger(FileHandlerService.class);
     private static final String RECORD_TEMPLATE = """
-             ## {time}
-             ### 用户请求
+             # {time}
+             ## 用户请求
              {user}\s
-             ### 模型回复
+             ## 模型回复
              {reply}
              \s
             """;
